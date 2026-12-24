@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-25 02:19",
+  "update_time": "2026-12-25 07:55",
   "items": [
     {
       "title": "沪铜冲9.2万未站稳：买的是交割货，不是需求",
@@ -20,6 +20,12 @@
       "date": "2026-12-25"
     },
     {
+      "title": "● LME金属期货多数上涨 伦铝疲软收逾16个月新低",
+      "url": "https://www.ccmn.cn/news/ZX003/202612/704eae8937dc424183c36a28a568d8f9.html",
+      "tag": "铝",
+      "date": "2026-12-25"
+    },
+    {
       "title": "● 现货一个月跌逾3500元、沪期铝亦创近两年新低：铝市&quot;近端定价&quot;正式让位",
       "url": "https://www.ccmn.cn/news/ZX003/202612/17745c76d9c74a9a8747d3d3672afd6a.html",
       "tag": "铝",
@@ -32,15 +38,27 @@
       "date": "2026-12-25"
     },
     {
-      "title": "● 长江有色：24日铝价暴跌     月度跌幅约15.69%",
-      "url": "https://www.ccmn.cn/news/ZX003/202612/91b28745420d4d7d939264da8500a5f6.html",
-      "tag": "铝",
-      "date": "2026-12-25"
-    },
-    {
       "title": "● 有色板块收平，正海磁材盛达资源逆势领涨",
       "url": "https://www.ccmn.cn/news/ZX005/202612/315947c5abeb4c22a4545035893fb976.html",
       "tag": "稀土",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Mysteel日报：国内无取向硅钢价格弱势运行 成交表现偏弱",
+      "url": "https://gc.mysteel.com/a/26122417/2E5895D5CD20A779.html",
+      "tag": "硅钢",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Mysteel日报：国内无取向硅钢价格弱稳运行 成交表现不佳",
+      "url": "https://gc.mysteel.com/a/26122317/DC43B25B852C48CA.html",
+      "tag": "硅钢",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "海关总署：11月我国无取向出口总量同比增长4.06%",
+      "url": "https://gc.mysteel.com/a/26122314/A533BF31CF90D396.html",
+      "tag": "硅钢",
       "date": "2026-12-25"
     }
   ]
