@@ -1,9 +1,15 @@
 {
-  "update_time": "2026-12-31 03:02",
+  "update_time": "2026-12-31 08:54",
   "items": [
     {
       "title": "升水退潮、沪铜守住9.17万：铜价在换锚，不是在转向",
       "url": "https://www.ccmn.cn/news/ZX003/202612/a26ca79346224efe96a757921ba66b56.html",
+      "tag": "铜",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "● Codelco减产两成撞上鹰派纪要：铜价这一夜为何没跟美股一起跌",
+      "url": "https://www.ccmn.cn/news/ZX003/202612/b3e34630be08495d9cee501e59765c7e.html",
       "tag": "铜",
       "date": "2026-12-31"
     },
@@ -14,26 +20,20 @@
       "date": "2026-12-31"
     },
     {
-      "title": "● 升水退坡千元：铜线缆原料账本重算与年末交期分化",
-      "url": "https://www.ccmn.cn/news/ZX003/202612/2aff259700a14d7b95d64c8cb1a1bd8a.html",
-      "tag": "铜",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "● 四百美元升水归零、万八告破：铝市定价权移向2027",
-      "url": "https://www.ccmn.cn/news/ZX003/202612/a81f6fd6c69744469149019e508bb46f.html",
+      "title": "● 长江有：铸造铝合金夜盘收跌0.87%，减仓移月为主",
+      "url": "https://www.ccmn.cn/news/ZX003/202612/e2ac5c7be0dc4606991b42ee2e1f416c.html",
       "tag": "铝",
       "date": "2026-12-31"
     },
     {
-      "title": "● 伦铝创 18 个月新低！连续六日收跌，供应放量 + AI 需求预期降温压制行情",
-      "url": "https://www.ccmn.cn/news/ZX018/202612/8ee96849973944f6a951a316b467102b.html",
+      "title": "● 长江有色：氧化铝主力夜盘收跌0.34%",
+      "url": "https://www.ccmn.cn/news/ZX003/202612/c2bcb501f3fd42619f0db848ccf7816a.html",
       "tag": "铝",
       "date": "2026-12-31"
     },
     {
-      "title": "● 长江有色：30日铝价大跌    节前高位套现意愿增强，大跌行情何时休？",
-      "url": "https://www.ccmn.cn/news/ZX003/202612/276f6ef62ba5426c9aefb58b7b336ad7.html",
+      "title": "● LME金属期货普遍下跌 伦铝六连跌报逾18个月新低",
+      "url": "https://www.ccmn.cn/news/ZX003/202612/7a0e01e60c3b4531b0bd2f8f86fcce3f.html",
       "tag": "铝",
       "date": "2026-12-31"
     },
