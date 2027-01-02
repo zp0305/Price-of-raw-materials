@@ -1,18 +1,11 @@
 {
-  "update_time": "2027-01-02 03:22",
+  "update_time": "2027-01-02 09:04",
   "today": [
     {
       "code": "CU",
       "name": "电解铜",
       "price": 97696,
       "change": 0,
-      "date": "2027-01-02"
-    },
-    {
-      "code": "ADC12",
-      "name": "ADC12",
-      "price": 24606,
-      "change": -190,
       "date": "2027-01-02"
     },
     {
